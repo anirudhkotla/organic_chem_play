@@ -1,0 +1,241 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - img [ref=e6]
+      - generic [ref=e9]:
+        - heading "ChemLab Kids" [level=1] [ref=e10]
+        - paragraph [ref=e11]: Organic Chemistry Playground
+    - generic [ref=e12]:
+      - button "Clear Jar" [ref=e13] [cursor=pointer]:
+        - img [ref=e15]
+        - text: Clear Jar
+      - button "Badges" [ref=e18] [cursor=pointer]:
+        - img [ref=e20]
+        - text: Badges
+      - button "Periodic Table" [ref=e23] [cursor=pointer]:
+        - img [ref=e25]
+        - text: Periodic Table
+  - main [ref=e30]:
+    - complementary [ref=e31]:
+      - heading "Atom Cards" [level=2] [ref=e32]:
+        - img [ref=e34]
+        - text: Atom Cards
+      - paragraph [ref=e38]: Drag an atom into the jar!
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - generic [ref=e41]: C
+          - generic [ref=e42]: Carbon
+          - text: ⭐ Star of Organic Chemistry
+        - generic [ref=e43]:
+          - generic [ref=e44]: H
+          - generic [ref=e45]: Hydrogen
+        - generic [ref=e46]:
+          - generic [ref=e47]: O
+          - generic [ref=e48]: Oxygen
+        - generic [ref=e49]:
+          - generic [ref=e50]: "N"
+          - generic [ref=e51]: Nitrogen
+        - generic [ref=e52]:
+          - generic [ref=e53]: Cl
+          - generic [ref=e54]: Chlorine
+        - generic [ref=e55]:
+          - generic [ref=e56]: Br
+          - generic [ref=e57]: Bromine
+        - generic [ref=e58]:
+          - generic [ref=e59]: F
+          - generic [ref=e60]: Fluorine
+        - generic [ref=e61]:
+          - generic [ref=e62]: I
+          - generic [ref=e63]: Iodine
+        - generic [ref=e64]:
+          - generic [ref=e65]: S
+          - generic [ref=e66]: Sulfur
+        - generic [ref=e67]:
+          - generic [ref=e68]: P
+          - generic [ref=e69]: Phosphorus
+        - generic [ref=e70]:
+          - generic [ref=e71]: Na
+          - generic [ref=e72]: Sodium
+        - generic [ref=e73]:
+          - generic [ref=e74]: K
+          - generic [ref=e75]: Potassium
+        - generic [ref=e76]:
+          - generic [ref=e77]: Mg
+          - generic [ref=e78]: Magnesium
+        - generic [ref=e79]:
+          - generic [ref=e80]: Ca
+          - generic [ref=e81]: Calcium
+        - generic [ref=e82]:
+          - generic [ref=e83]: Li
+          - generic [ref=e84]: Lithium
+        - generic [ref=e85]:
+          - generic [ref=e86]: Fe
+          - generic [ref=e87]: Iron
+        - generic [ref=e88]:
+          - generic [ref=e89]: Cu
+          - generic [ref=e90]: Copper
+        - generic [ref=e91]:
+          - generic [ref=e92]: Zn
+          - generic [ref=e93]: Zinc
+        - generic [ref=e94]:
+          - generic [ref=e95]: Si
+          - generic [ref=e96]: Silicon
+    - generic [ref=e97]:
+      - img [ref=e100]
+      - generic [ref=e103]:
+        - img
+        - generic: Drop atoms here to start a reaction!
+    - complementary [ref=e106]:
+      - heading "Lab Notes" [level=2] [ref=e107]:
+        - img [ref=e109]
+        - text: Lab Notes
+      - generic [ref=e114]: Hi, young scientist! Drag atoms from the cards into the jar. Watch what happens when they meet — the newest note always appears right here.
+  - generic [ref=e115]:
+    - generic [ref=e116]:
+      - heading "Periodic Table" [level=2] [ref=e117]:
+        - img [ref=e119]
+        - text: Periodic Table
+      - button "Close" [ref=e124] [cursor=pointer]:
+        - img [ref=e126]
+        - text: Close
+    - generic [ref=e128]:
+      - generic [ref=e129]:
+        - generic [ref=e130]: "1"
+        - text: H
+      - generic [ref=e147]:
+        - generic [ref=e148]: "2"
+        - text: He
+      - generic [ref=e149]:
+        - generic [ref=e150]: "3"
+        - text: Li
+      - generic [ref=e151]:
+        - generic [ref=e152]: "4"
+        - text: Be
+      - generic [ref=e163]:
+        - generic [ref=e164]: "5"
+        - text: B
+      - generic [ref=e165]:
+        - generic [ref=e166]: "6"
+        - text: C
+      - generic [ref=e167]:
+        - generic [ref=e168]: "7"
+        - text: "N"
+      - generic [ref=e169]:
+        - generic [ref=e170]: "8"
+        - text: O
+      - generic [ref=e171]:
+        - generic [ref=e172]: "9"
+        - text: F
+      - generic [ref=e173]:
+        - generic [ref=e174]: "10"
+        - text: Ne
+      - generic [ref=e175]:
+        - generic [ref=e176]: "11"
+        - text: Na
+      - generic [ref=e177]:
+        - generic [ref=e178]: "12"
+        - text: Mg
+      - generic [ref=e189]:
+        - generic [ref=e190]: "13"
+        - text: Al
+      - generic [ref=e191]:
+        - generic [ref=e192]: "14"
+        - text: Si
+      - generic [ref=e193]:
+        - generic [ref=e194]: "15"
+        - text: P
+      - generic [ref=e195]:
+        - generic [ref=e196]: "16"
+        - text: S
+      - generic [ref=e197]:
+        - generic [ref=e198]: "17"
+        - text: Cl
+      - generic [ref=e199]:
+        - generic [ref=e200]: "18"
+        - text: Ar
+      - generic [ref=e201]:
+        - generic [ref=e202]: "19"
+        - text: K
+      - generic [ref=e203]:
+        - generic [ref=e204]: "20"
+        - text: Ca
+      - generic "Sc — coming to the lab soon!" [ref=e205]: Sc
+      - generic "Ti — coming to the lab soon!" [ref=e206]: Ti
+      - generic "V — coming to the lab soon!" [ref=e207]: V
+      - generic "Cr — coming to the lab soon!" [ref=e208]: Cr
+      - generic "Mn — coming to the lab soon!" [ref=e209]: Mn
+      - generic [ref=e210]:
+        - generic [ref=e211]: "26"
+        - text: Fe
+      - generic "Co — coming to the lab soon!" [ref=e212]: Co
+      - generic "Ni — coming to the lab soon!" [ref=e213]: Ni
+      - generic [ref=e214]:
+        - generic [ref=e215]: "29"
+        - text: Cu
+      - generic [ref=e216]:
+        - generic [ref=e217]: "30"
+        - text: Zn
+      - generic "Ga — coming to the lab soon!" [ref=e218]: Ga
+      - generic "Ge — coming to the lab soon!" [ref=e219]: Ge
+      - generic "As — coming to the lab soon!" [ref=e220]: As
+      - generic "Se — coming to the lab soon!" [ref=e221]: Se
+      - generic [ref=e222]:
+        - generic [ref=e223]: "35"
+        - text: Br
+      - generic "Kr — coming to the lab soon!" [ref=e224]: Kr
+      - generic "Rb — coming to the lab soon!" [ref=e225]: Rb
+      - generic "Sr — coming to the lab soon!" [ref=e226]: Sr
+      - generic "Y — coming to the lab soon!" [ref=e227]: "Y"
+      - generic "Zr — coming to the lab soon!" [ref=e228]: Zr
+      - generic "Nb — coming to the lab soon!" [ref=e229]: Nb
+      - generic "Mo — coming to the lab soon!" [ref=e230]: Mo
+      - generic "Tc — coming to the lab soon!" [ref=e231]: Tc
+      - generic "Ru — coming to the lab soon!" [ref=e232]: Ru
+      - generic "Rh — coming to the lab soon!" [ref=e233]: Rh
+      - generic "Pd — coming to the lab soon!" [ref=e234]: Pd
+      - generic "Ag — coming to the lab soon!" [ref=e235]: Ag
+      - generic "Cd — coming to the lab soon!" [ref=e236]: Cd
+      - generic "In — coming to the lab soon!" [ref=e237]: In
+      - generic "Sn — coming to the lab soon!" [ref=e238]: Sn
+      - generic "Sb — coming to the lab soon!" [ref=e239]: Sb
+      - generic "Te — coming to the lab soon!" [ref=e240]: Te
+      - generic [ref=e241]:
+        - generic [ref=e242]: "53"
+        - text: I
+      - generic "Xe — coming to the lab soon!" [ref=e243]: Xe
+      - generic "Cs — coming to the lab soon!" [ref=e244]: Cs
+      - generic "Ba — coming to the lab soon!" [ref=e245]: Ba
+      - generic "La — coming to the lab soon!" [ref=e246]: La
+      - generic "Hf — coming to the lab soon!" [ref=e247]: Hf
+      - generic "Ta — coming to the lab soon!" [ref=e248]: Ta
+      - generic "W — coming to the lab soon!" [ref=e249]: W
+      - generic "Re — coming to the lab soon!" [ref=e250]: Re
+      - generic "Os — coming to the lab soon!" [ref=e251]: Os
+      - generic "Ir — coming to the lab soon!" [ref=e252]: Ir
+      - generic "Pt — coming to the lab soon!" [ref=e253]: Pt
+      - generic "Au — coming to the lab soon!" [ref=e254]: Au
+      - generic "Hg — coming to the lab soon!" [ref=e255]: Hg
+      - generic "Tl — coming to the lab soon!" [ref=e256]: Tl
+      - generic "Pb — coming to the lab soon!" [ref=e257]: Pb
+      - generic "Bi — coming to the lab soon!" [ref=e258]: Bi
+      - generic "Po — coming to the lab soon!" [ref=e259]: Po
+      - generic "At — coming to the lab soon!" [ref=e260]: At
+      - generic "Rn — coming to the lab soon!" [ref=e261]: Rn
+      - generic "Fr — coming to the lab soon!" [ref=e262]: Fr
+      - generic "Ra — coming to the lab soon!" [ref=e263]: Ra
+      - generic "Ac — coming to the lab soon!" [ref=e264]: Ac
+      - generic "Rf — coming to the lab soon!" [ref=e265]: Rf
+      - generic "Db — coming to the lab soon!" [ref=e266]: Db
+      - generic "Sg — coming to the lab soon!" [ref=e267]: Sg
+      - generic "Bh — coming to the lab soon!" [ref=e268]: Bh
+      - generic "Hs — coming to the lab soon!" [ref=e269]: Hs
+      - generic "Mt — coming to the lab soon!" [ref=e270]: Mt
+      - generic "Ds — coming to the lab soon!" [ref=e271]: Ds
+      - generic "Rg — coming to the lab soon!" [ref=e272]: Rg
+      - generic "Cn — coming to the lab soon!" [ref=e273]: Cn
+      - generic "Nh — coming to the lab soon!" [ref=e274]: Nh
+      - generic "Fl — coming to the lab soon!" [ref=e275]: Fl
+      - generic "Mc — coming to the lab soon!" [ref=e276]: Mc
+      - generic "Lv — coming to the lab soon!" [ref=e277]: Lv
+      - generic "Ts — coming to the lab soon!" [ref=e278]: Ts
+      - generic "Og — coming to the lab soon!" [ref=e279]: Og

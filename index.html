@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>ChemLab Kids — Organic Chemistry Playground</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%238a6bf0%22 stroke-width=%222%22><path d=%22M9.5 2.5h5M10.5 2.5v6l-6.2 9.6A2 2 0 0 0 6 21.5h12a2 2 0 0 0 1.7-3.4L13.5 8.5v-6%22/></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="brand-icon" id="brand-icon"></span>
+      <div>
+        <h1>ChemLab Kids</h1>
+        <p>Organic Chemistry Playground</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="btn-clear" class="pill-btn" title="Empty the reaction jar"><span class="btn-ic" data-icon="eraser"></span>Clear Jar</button>
+      <button id="btn-achievements" class="pill-btn" title="Your discoveries"><span class="btn-ic" data-icon="trophy"></span>Badges</button>
+      <button id="btn-table" class="pill-btn" title="Open the periodic table"><span class="btn-ic" data-icon="grid"></span>Periodic Table</button>
+    </div>
+  </header>
+
+  <main id="bench">
+    <aside id="palette" class="glass">
+      <h2><span class="btn-ic" data-icon="atom"></span>Atom Cards</h2>
+      <p class="hint-text">Drag an atom into the jar!</p>
+      <div id="palette-cards"></div>
+    </aside>
+
+    <section id="lab">
+      <div id="equation-bar" hidden>
+        <span class="btn-ic eq-ic" data-icon="flask"></span>
+        <span id="equation-content"></span>
+      </div>
+      <div id="chamber-wrap">
+        <div id="chamber">
+          <div class="chamber-glass"></div>
+          <div class="liquid"><div class="wave"></div><div class="wave wave2"></div></div>
+          <svg id="bond-layer"></svg>
+          <div id="atom-layer"></div>
+          <canvas id="fx-canvas"></canvas>
+          <div id="chamber-empty-msg">Drop atoms here to start a reaction!</div>
+        </div>
+        <div id="bench-table"></div>
+      </div>
+    </section>
+
+    <aside id="panel" class="glass">
+      <h2><span class="btn-ic" data-icon="clipboard"></span>Lab Notes</h2>
+      <div id="badges"></div>
+      <div id="note"></div>
+    </aside>
+  </main>
+
+  <div id="periodic-drawer" class="glass">
+    <div class="drawer-head">
+      <h2><span class="btn-ic" data-icon="grid"></span>Periodic Table</h2>
+      <button id="btn-close-table" class="pill-btn"><span class="btn-ic" data-icon="close"></span>Close</button>
+    </div>
+    <div id="ptable"></div>
+  </div>
+
+  <div id="tooltip" hidden></div>
+  <div id="toast-zone"></div>
+
+  <div id="celebration" hidden>
+    <div class="celebrate-card glass">
+      <div class="celebrate-icon" id="celebrate-icon"></div>
+      <h2 id="celebrate-title"></h2>
+      <p id="celebrate-fact"></p>
+      <button id="celebrate-close" class="pill-btn big">Keep Experimenting!</button>
+    </div>
+  </div>
+
+  <div id="achieve-modal" hidden>
+    <div class="achieve-card glass">
+      <h2><span class="btn-ic" data-icon="trophy"></span>Your Discoveries</h2>
+      <div id="achieve-list"></div>
+      <button id="achieve-close" class="pill-btn big">Back to the Lab</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/icons.js"></script>
+<script src="js/elements.js"></script>
+<script src="js/molecules.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/panel.js"></script>
+<script src="js/achievements.js"></script>
+<script src="js/chamber.js"></script>
+<script src="js/periodic.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
